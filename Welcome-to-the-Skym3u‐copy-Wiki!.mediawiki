@@ -1,0 +1,117 @@
+<div align="center">🚀 SKY M3U COPY
+
+Smart IPTV Playlist Automation System
+
+Collect • Validate • Filter • Organize • Generate
+
+"Status" (https://img.shields.io/badge/Project-Active-brightgreen?style=for-the-badge)
+"Platform" (https://img.shields.io/badge/Platform-GitHub-black?style=for-the-badge&logo=github)
+"Playlist" (https://img.shields.io/badge/Format-M3U%2FM3U8-blue?style=for-the-badge)
+"Automation" (https://img.shields.io/badge/Automation-Enabled-success?style=for-the-badge)
+
+---
+
+📡 Welcome to the Official Project Wiki
+
+A smart and automated system for processing, filtering, organizing, and generating IPTV playlists.
+
+</div>---
+
+📌 01 | PROJECT OVERVIEW
+
+Skym3u-copy is an automated IPTV playlist processing project designed to improve playlist quality, channel organization, and stream availability.
+
+Our system focuses on identifying working streams and maintaining an organized playlist.
+
+⚡ 02 | KEY FEATURES
+
+Feature| Description
+🚀 Fast Detection| Identifies fast-working streams
+🐢 Slow Detection| Retains slow but working streams
+❌ Dead Filter| Removes unavailable streams
+📂 Auto Category| Automatically organizes categories
+🔄 Auto Update| Scheduled playlist generation
+🧹 Duplicate Removal| Removes duplicate channels
+⭐ Priority Channels| Preserves configured important channels
+📺 M3U Generator| Generates organized M3U playlists
+
+🛠️ 03 | HOW IT WORKS
+
+       IPTV SOURCE
+            │
+            ▼
+     DOWNLOAD PLAYLIST
+            │
+            ▼
+      STREAM VALIDATION
+            │
+      ┌─────┴─────┐
+      ▼           ▼
+   WORKING       DEAD
+      │           │
+      ▼           ▼
+  FAST / SLOW   REMOVE
+      │
+      ▼
+  AUTO CATEGORY
+      │
+      ▼
+ DUPLICATE FILTER
+      │
+      ▼
+  FINAL M3U FILE
+
+📊 04 | PROJECT STATUS
+
+Component| Status
+Playlist Processing| 🟢 Active
+Stream Validation| 🟢 Active
+Category Detection| 🟢 Active
+Duplicate Removal| 🟢 Active
+GitHub Automation| 🟢 Active
+
+Feature status may change as development progresses.
+
+
+
+🔄 05 | AUTOMATION SYSTEM
+
+The project uses GitHub Actions to automate playlist processing.
+
+Automation Pipeline:
+
+- Fetch playlist sources.
+- Validate stream availability.
+- Filter unavailable channels.
+- Organize channel categories.
+- Generate the final playlist.
+- Publish updated output.
+
+🗺️ 06 | DEVELOPMENT ROADMAP
+
+- [x] Initial project setup
+- [x] IPTV playlist processing
+- [x] Stream validation system
+- [x] Automatic category organization
+- [ ] Advanced stream monitoring
+- [ ] Improved playlist optimization
+- [ ] Detailed processing reports
+- [ ] Advanced automation improvements
+
+👨‍💻 07 | DEVELOPER
+
+<div align="center">KALLYAN BISWAS
+
+Project Developer & Maintainer
+
+""GitHub" (https://img.shields.io/badge/GitHub-Mrbotrx-black?style=for-the-badge&logo=github)" (https://github.com/Mrbotrx)
+
+---
+
+SKY M3U COPY
+
+Smart Playlist Processing. Automated Performance.
+
+THANK YOU FOR VISITING! ❤️
+
+</div>
